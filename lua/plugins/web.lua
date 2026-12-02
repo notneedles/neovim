@@ -18,8 +18,7 @@ return {
         "jsdoc",
         "css",
         "html",
-        "json",
-        "jsonc",
+        "json", -- also used for jsonc files (there is no separate jsonc parser)
         "yaml",
         "markdown",
         "markdown_inline",
@@ -34,7 +33,7 @@ return {
   -----------------------------------------------------------------------------
   {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
-    dependencies = { "williamboman/mason.nvim" },
+    dependencies = { "mason-org/mason.nvim" },
     event = "VeryLazy",
     opts = {
       ensure_installed = {

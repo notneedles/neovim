@@ -10,8 +10,8 @@ return {
   -----------------------------------------------------------------------------
   {
     "mrcjkb/rustaceanvim",
-    version = "^6",
-    ft = "rust",
+    version = "^9",
+    lazy = false, -- le plugin gère lui-même son chargement (recommandé par son README)
     init = function()
       local nvchad = require "nvchad.configs.lspconfig"
 
@@ -92,7 +92,6 @@ return {
     event = { "BufRead Cargo.toml" },
     opts = {
       completion = {
-        cmp = { enabled = true }, -- versions/features dans l'autocomplétion nvim-cmp
         crates = { -- recherche de noms de crates sur crates.io
           enabled = true,
           max_results = 8,
@@ -102,7 +101,7 @@ return {
       lsp = {
         enabled = true,
         actions = true, -- code actions (upgrade...) via <leader>ca
-        completion = false, -- complétion gérée par la source cmp ci-dessus
+        completion = true, -- versions/features/noms de crates dans nvim-cmp (source nvim_lsp)
         hover = true, -- K affiche les infos du crate
       },
     },
