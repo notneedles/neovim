@@ -1,7 +1,8 @@
 return {
   {
     "stevearc/conform.nvim",
-    -- event = 'BufWritePre', -- uncomment for format on save
+    event = { "BufWritePre" }, -- load before save so format-on-save fires
+    cmd = { "ConformInfo" },
     opts = require "configs.conform",
   },
 
@@ -13,36 +14,16 @@ return {
     end,
   },
 
-  {
-    "williamboman/mason.nvim"
-  },
+  -- test new blink
+  -- { import = "nvchad.blink.lazyspec" },
 
-  {
-    "nvim-treesitter/nvim-treesitter",
-    opts = {
-      ensure_installed = {
-        "vim", "lua", "vimdoc",
-       "html", "css"
-      },
-    },
-  },
-
-  {
-    'mrcjkb/rustaceanvim',
-    version = '^5', -- Recommended
-    lazy = false, -- This plugin is already lazy
-    ["rust-analyzer"] = {
-      cargo = {
-        allFeature = true,
-      }
-    },
-  },
-
-  {
-    "rust-lang/rust.vim",
-    ft = "rust",
-    init = function ()
-      vim.g.rustfmt_autosave = 1
-    end
-  },
+  -- {
+  -- 	"nvim-treesitter/nvim-treesitter",
+  -- 	opts = {
+  -- 		ensure_installed = {
+  -- 			"vim", "lua", "vimdoc",
+  --      "html", "css"
+  -- 		},
+  -- 	},
+  -- },
 }

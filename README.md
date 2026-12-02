@@ -1,8 +1,9 @@
-# Plugins
-Auto-format on save for Rust file, rust-analyzer, inlay hints, mason.
-Not a many plugins due to the productivity first mentality and NvChad also has a lot of really cool features built in, so no more plugins needed at the moment.
+**This repo is supposed to be used as config by NvChad users!**
 
-# Don't forget
-`:Lazy sync`
+- The main nvchad repo (NvChad/NvChad) is used as a plugin by this repo.
+- So you just import its modules , like `require "nvchad.options" , require "nvchad.mappings"`
+- So you can delete the .git from this repo ( when you clone it locally ) or fork it :)
 
-`:Mason` -> `/rust-analyzer`, `/lua-language-server`...
+# Credits
+
+1) Lazyvim starter https://github.com/LazyVim/starter as nvchad's starter was inspired by Lazyvim's . It made a lot of things easier!
